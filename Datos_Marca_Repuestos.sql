@@ -1,0 +1,22 @@
+use Taller_Mecanico
+
+/* Marcas_Repuestos (id, nombre) */
+insert into Marcas_Repuestos values (1, 'Techmax')
+insert into Marcas_Repuestos values (2, 'Riseuvo')
+insert into Marcas_Repuestos values (3, 'Varta')
+insert into Marcas_Repuestos values (4, 'BBS')
+insert into Marcas_Repuestos values (5, 'SpeedLine')
+insert into Marcas_Repuestos values (6, 'Yokohama')
+insert into Marcas_Repuestos values (7, 'Pirelli')
+insert into Marcas_Repuestos values (8, 'Brembo')
+insert into Marcas_Repuestos values (9, 'Stark')
+insert into Marcas_Repuestos values (10, 'Cobreq')
+insert into Marcas_Repuestos values (11, 'Syl')
+insert into Marcas_Repuestos values (12, 'Nakamoto')
+insert into Marcas_Repuestos values (13, 'Bilstein')
+insert into Marcas_Repuestos values (14, 'Castrol')
+insert into Marcas_Repuestos values (15, 'Repsol')
+insert into Marcas_Repuestos values (16, 'Valeo')
+insert into Marcas_Repuestos values (17, 'Bosch')
+insert into Marcas_Repuestos values (18, 'Motul')
+insert into Marcas_Repuestos values (19, 'Mannol')

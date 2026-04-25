@@ -1,0 +1,21 @@
+use Taller_Mecanico
+
+/* Respuestos (id, nombre, precio_unitario, linea_repuesto_id, marca_repuesto_id, impuesto_id) */
+insert into Repuestos values (1, 'Llanta T1', 900000, 1, 4, 1)
+insert into Repuestos values (2, 'Llanta T2', 1000000, 1, 5, 1)
+insert into Repuestos values (3, 'Cubierta T1', 400000, 1, 4, 1)
+insert into Repuestos values (4, 'Cubierta T2', 500000, 1, 4, 1)
+insert into Repuestos values (5, 'Foco led', 10000, 2, 1, 1)
+insert into Repuestos values (6, 'Fusible', 5000, 1, 2, 1)
+insert into Repuestos values (7, 'Freno de Disco T1', 150000, 3, 8, 1)
+insert into Repuestos values (8, 'Freno de Disco T2', 170000, 3, 9, 1)
+insert into Repuestos values (9, 'Pastilla de freno T1', 250000, 3, 10, 1)
+insert into Repuestos values (10, 'Pastilla de freno T2', 300000, 3, 11, 1)
+insert into Repuestos values (11, 'Buje', 60000, 3, 12, 1)
+insert into Repuestos values (12, 'Amortiguador', 500000, 3, 13, 1)
+insert into Repuestos values (13, 'Aceite Motor T1', 150000, 4, 14, 1)
+insert into Repuestos values (14, 'Aceite Motor T2', 160000, 4, 15, 1)
+insert into Repuestos values (15, 'Liquido de freno T1', 80000, 4, 16, 1)
+insert into Repuestos values (16, 'Liquido de freno T2', 90000, 4, 17, 1)
+insert into Repuestos values (17, 'Aceite de caja T1', 120000, 4, 18, 1)
+insert into Repuestos values (18, 'Aceite de caja T2', 200000, 4, 19, 1)
